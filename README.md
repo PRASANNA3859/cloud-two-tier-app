@@ -104,6 +104,3 @@ It does **not** claim:
 
 ---
 
-## Interview Explanation (Short)
-
-> “This project deploys a two-tier Flask application on AWS EC2 using Terraform for infrastructure provisioning, Docker for containerization, and Bash for automation.”
